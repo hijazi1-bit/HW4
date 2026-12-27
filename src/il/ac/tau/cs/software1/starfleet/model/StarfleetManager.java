@@ -2,6 +2,7 @@ package il.ac.tau.cs.software1.starfleet.model;
 
 import java.util.Collections;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
@@ -76,7 +77,13 @@ public class StarfleetManager {
 	 * Returns a set containing the names of all the fleet's weapons installed on any ship
 	 */
 	public static Set<String> getFleetWeaponNames(Collection<Spaceship> fleet) {
-		// TODO (Question 7): implement
+		List<Spaceship> copy = new ArrayList<>(fleet);
+		Set<String> weapon=new HashSet<>();
+		for(Spaceship ship:copy){
+			if(ship instanceof myBattleship){
+				((myBattleship) ship).getWeapon().stream().forEach(w->weapon.add(w.toString()));
+			}
+		}
 		return null;
 
 	}
