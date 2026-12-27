@@ -62,8 +62,12 @@ public class StarfleetManager {
 	 * Returns the total annual maintenance cost of the fleet (which is the sum of maintenance costs of all the fleet's ships)
 	 */
 	public static int getTotalMaintenanceCost (Collection<Spaceship> fleet) {
-		// TODO (Question 6): implement
-		return 0;
+		List<Spaceship>copy =new ArrayList<>(fleet);
+		int sum=0;
+		for(Spaceship ship:copy){
+			sum+= ship.getAnnualMaintenanceCost();
+		}
+		return sum;
 
 	}
 
