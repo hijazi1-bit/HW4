@@ -46,7 +46,7 @@ public class TransportShip extends mySpaceship {
 
 	public String toString(){
 		return super.toString()+
-		"\n\t"+"Passenger Capacity="+this.getPassengerCapacity()+
-		"\n\t"+"Cargo Capacity="+this.getCargoCapacity();
+		"\n\t"+"CargoCapacity="+this.getCargoCapacity()+
+		"\n\t"+"PassengerCapacity="+this.getPassengerCapacity();
 	}
 }
