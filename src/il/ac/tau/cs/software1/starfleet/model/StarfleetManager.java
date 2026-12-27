@@ -81,7 +81,7 @@ public class StarfleetManager {
 		Set<String> weapon=new HashSet<>();
 		for(Spaceship ship:copy){
 			if(ship instanceof myBattleship){
-				((myBattleship) ship).getWeapon().stream().forEach(w->weapon.add(w.toString()));
+				((myBattleship) ship).getWeapon().stream().forEach(w->weapon.add(w.getName()));
 			}
 		}
 		return weapon;
