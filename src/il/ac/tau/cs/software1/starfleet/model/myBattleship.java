@@ -25,4 +25,8 @@ public abstract class myBattleship extends mySpaceship {
         return this.getWeapon().stream().mapToInt(Weapon::getAnnualMaintenanceCost).sum();
     }
     public abstract int getAnnualMaintenanceCost();
+    @Override
+    public String toString(){
+        return super.toString()+"\n\t"+"weapons:"+this.weapons.toString();
+    }
 }

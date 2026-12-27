@@ -31,9 +31,9 @@ public abstract class myCrewMember implements CrewMember {
         if(other instanceof myCrewMember){
             return ((myCrewMember)other).getName().equals(this.getName());
         }
-        else{
-            return false;
-        }
+        
+        return false;
+       
         
     }
 
