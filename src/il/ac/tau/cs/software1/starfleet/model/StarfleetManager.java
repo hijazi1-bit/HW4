@@ -84,7 +84,7 @@ public class StarfleetManager {
 				((myBattleship) ship).getWeapon().stream().forEach(w->weapon.add(w.toString()));
 			}
 		}
-		return null;
+		return weapon;
 
 	}
 
