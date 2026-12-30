@@ -1,6 +1,6 @@
 package il.ac.tau.cs.software1.starfleet.controller;
 
-import il.ac.tau.cs.software1.starfleet.StarfleetReport;
+
 import il.ac.tau.cs.software1.starfleet.model.*;
 import il.ac.tau.cs.software1.starfleet.view.*;
 
