@@ -20,14 +20,24 @@ public class StarfleetController {
 		this.fleet = fleet;
 		this.view = view;
 
-		// TODO (Question 13): add a listener to the fleet, and show the fleet in the view
+		fleet.addListener(()-> this.refresh());
+		this.refresh();
 
 		// TODO (Question 14): set the three callbacks of the view
 	}
 
 	// Shows the current state of the fleet in the view: the ships, and the status line
 	public void refresh() {
-		// TODO (Question 13): implement
+		this.view.showShips(fleet.getShips());
+		this.view.showStatus("Ships: "+
+		fleet.getShips().size()+
+		" | "+
+		"Crew members: "+
+		StarfleetManager.getTotalNumberOfFleetCrewMembers(this.fleet.getShips())+
+		" | "+
+		"Annual maintenance cost: "+
+		StarfleetManager.getTotalMaintenanceCost(fleet.getShips()));
+
 	}
 
 	// The user filled the "Commission Ship" form
