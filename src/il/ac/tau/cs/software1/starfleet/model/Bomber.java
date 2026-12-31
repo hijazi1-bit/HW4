@@ -13,8 +13,8 @@ import java.util.Set;
  * the class inherits from another class after your changes.
  */
 public class Bomber extends myBattleship {
-	private final int BASE_COST = 5000;
-	private final int DISCOUNT_PER_TECHNICIAN=10;
+	private static final int BASE_COST = 5000;
+	private static final int DISCOUNT_PER_TECHNICIAN=10;
 	private final int numberOfTechnicians;
 	
 
